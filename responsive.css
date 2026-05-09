@@ -1,0 +1,288 @@
+/* =============================================
+   MOBILE RESPONSIVE - MEDIA QUERIES
+   Yeh apne style.css ke BILKUL END mein paste karo
+============================================= */
+
+/* ---- TABLET (768px tak) ---- */
+@media (max-width: 768px) {
+
+    /* HEADER */
+    .headerContainer {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navLinks ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* HERO SECTION */
+    .heroContainer {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .heroHeading {
+        font-size: 32px;
+        padding-bottom: 20px;
+    }
+
+    .heroContent {
+        font-size: 15px;
+        padding-bottom: 20px;
+    }
+
+    .heroBtn {
+        justify-content: center;
+    }
+
+    .socialPng {
+        justify-content: center;
+    }
+
+    .heroImg {
+        width: 100%;
+        height: 350px;
+        margin-top: 40px;
+    }
+
+    .floatImg {
+        left: -40px;
+        width: 180px;
+    }
+
+    /* Herbs hide karo mobile pe */
+    .herb {
+        display: none;
+    }
+
+    /* DISH SECTION */
+    .dishCards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .lumpiaCard,
+    .fishCard,
+    .tofuCard,
+    .eggCard {
+        width: 45%;
+    }
+
+    .dishContentChild {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    /* FORM SECTION */
+    .formInput {
+        flex-direction: column;
+    }
+
+    .formHeading2 {
+        font-size: 24px;
+    }
+
+    .formHeading3 {
+        font-size: 15px;
+    }
+
+    /* DETAIL SECTION */
+    .detailSection {
+        flex-direction: column;
+        margin: 15px;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .imgOfInterior {
+        height: 40vh;
+        width: 100%;
+    }
+
+    /* CHEF SECTION */
+    .chefDetails {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cuisineDetails {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .chefImg img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* TESTIMONIAL */
+    .testimonialSection {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .testimonialCardContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonialCards {
+        width: 90%;
+        max-height: none;
+    }
+
+    /* NEWSLETTER */
+    .newsLetterSection {
+        padding: 40px 20px;
+    }
+
+    .newsletterHeading {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    .emailBox {
+        max-width: 90%;
+    }
+
+    /* ORDER SECTION */
+    .orderContent {
+        font-size: 32px;
+    }
+
+    .orderSite {
+        font-size: 32px;
+    }
+
+    .contentChild {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .orderLogo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .orderLogo img {
+        max-width: 150px;
+    }
+
+    /* FOOTER */
+    .footerSection {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 30px;
+    }
+
+    .addressContainer h2,
+    .hourContainer h2,
+    .contactContainer h2 {
+        font-size: 22px;
+        padding-bottom: 15px;
+    }
+
+    .footerNav h3 {
+        padding: 15px;
+        font-size: 12px;
+    }
+}
+
+/* ---- MOBILE SMALL (480px tak) ---- */
+@media (max-width: 480px) {
+
+    /* HEADER */
+    .navLinks ul {
+        gap: 5px;
+    }
+
+    .navLinks a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .btn {
+        width: 90%;
+    }
+
+    /* HERO */
+    .heroHeading {
+        font-size: 26px;
+    }
+
+    .menuBtn,
+    .bookBtn {
+        width: 45%;
+        font-size: 13px;
+    }
+
+    .heroImg {
+        height: 280px;
+    }
+
+    .floatImg {
+        width: 140px;
+        left: -20px;
+        bottom: -20px;
+    }
+
+    /* DISH CARDS - 1 column */
+    .lumpiaCard,
+    .fishCard,
+    .tofuCard,
+    .eggCard {
+        width: 90%;
+    }
+
+    .dishContent {
+        font-size: 26px;
+    }
+
+    /* CHEF */
+    .chefContent1 {
+        font-size: 26px;
+    }
+
+    .chefImg img {
+        max-width: 280px;
+    }
+
+    /* TESTIMONIAL */
+    .testimonialCards {
+        width: 95%;
+        padding: 20px;
+    }
+
+    /* NEWSLETTER */
+    .newsletterHeading {
+        font-size: 16px;
+    }
+
+    .emailBox {
+        flex-direction: column;
+        border-radius: 12px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .emailBox input {
+        width: 100%;
+    }
+
+    .newsletterBtn {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    .addressContainer h2,
+    .hourContainer h2,
+    .contactContainer h2 {
+        font-size: 18px;
+    }
+}
